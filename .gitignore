@@ -26,6 +26,10 @@ yarn-error.log*
 # vercel
 .vercel
 
+# secrets / tokens (never commit)
+gh_token.txt
+*.token
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
